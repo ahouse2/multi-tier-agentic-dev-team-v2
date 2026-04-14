@@ -1,0 +1,19 @@
+[project]
+name = "agentic-mirofish-bridge"
+version = "0.1.0"
+description = "MiroFish bridge service for Multi-Tier Agentic Dev Team"
+requires-python = ">=3.11,<3.13"
+dependencies = []
+
+[project.scripts]
+agentic-mirofish-bridge = "mirofish_bridge.__main__:main"
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

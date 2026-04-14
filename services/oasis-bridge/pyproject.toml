@@ -1,0 +1,21 @@
+[project]
+name = "agentic-oasis-bridge"
+version = "0.1.0"
+description = "OASIS bridge service for Multi-Tier Agentic Dev Team"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+  "camel-oasis==0.2.5"
+]
+
+[project.scripts]
+agentic-oasis-bridge = "oasis_bridge.__main__:main"
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

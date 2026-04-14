@@ -1,0 +1,41 @@
+vaultPath: /Users/house/Documents/Obsidian
+defaultRepo: /Volumes/MAC_DEV/REPOS/legal-crewai-platform
+databasePath: .agentic/runtime.sqlite
+api:
+  host: 127.0.0.1
+  port: 4100
+eventStream:
+  enabled: false
+  heartbeatMs: 3000
+providers:
+  ollama:
+    enabled: true
+    baseUrl: http://127.0.0.1:11434
+    chatModel: llama3:latest
+    embedModel: nomic-embed-text:latest
+  openrouter:
+    enabled: true
+    baseUrl: https://openrouter.ai/api/v1
+    chatModel: openrouter/free
+  pi:
+    enabled: true
+    provider: openrouter
+    model: openrouter/openai/gpt-oss-20b:free
+    sessionDir: .agentic/pi-sessions
+bridges:
+  oasis:
+    enabled: true
+    host: 127.0.0.1
+    port: 8781
+    python: python3.11
+  mirofish:
+    enabled: true
+    host: 127.0.0.1
+    port: 8782
+    python: python3.11
+    home: vendor/MiroFish
+approvalPolicy:
+  allowBranchWrites: true
+  allowCommit: true
+  allowMerge: false
+  allowDeploy: false

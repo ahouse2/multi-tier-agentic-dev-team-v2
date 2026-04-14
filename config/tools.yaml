@@ -1,0 +1,91 @@
+tools:
+  - id: knowledge.search
+    kind: knowledge
+    description: Search the local Obsidian vault for repo and decision context.
+    callerScopes: [orchestrator, lead, specialist]
+    tags: [knowledge, obsidian, search]
+    timeoutMs: 5000
+    retryCount: 1
+    costClass: free
+    enabled: true
+  - id: knowledge.read_note
+    kind: knowledge
+    description: Read a specific note from the local Obsidian vault.
+    callerScopes: [orchestrator, lead, specialist]
+    tags: [knowledge, obsidian, read]
+    timeoutMs: 5000
+    retryCount: 1
+    costClass: free
+    enabled: true
+  - id: knowledge.write_note
+    kind: knowledge
+    description: Write a structured engineering note into the local Obsidian vault.
+    callerScopes: [orchestrator, lead]
+    tags: [knowledge, obsidian, write]
+    timeoutMs: 5000
+    retryCount: 1
+    costClass: free
+    enabled: true
+  - id: knowledge.append_summary
+    kind: knowledge
+    description: Append a run summary note into the engineering-stack run log.
+    callerScopes: [orchestrator]
+    tags: [knowledge, obsidian, summary]
+    timeoutMs: 5000
+    retryCount: 1
+    costClass: free
+    enabled: true
+  - id: knowledge.link_artifact
+    kind: knowledge
+    description: Link a runtime artifact into an existing vault note.
+    callerScopes: [orchestrator, lead]
+    tags: [knowledge, obsidian, artifact]
+    timeoutMs: 5000
+    retryCount: 1
+    costClass: free
+    enabled: true
+  - id: provider.pi
+    kind: provider
+    description: Run the Pi execution adapter for concise repo-aware assessments.
+    callerScopes: [orchestrator]
+    tags: [provider, pi, execution]
+    timeoutMs: 90000
+    retryCount: 3
+    costClass: local-or-network
+    enabled: true
+  - id: provider.ollama
+    kind: provider
+    description: Query the local Ollama endpoint for chat and health checks.
+    callerScopes: [orchestrator, lead, specialist]
+    tags: [provider, ollama, local]
+    timeoutMs: 30000
+    retryCount: 1
+    costClass: free
+    enabled: true
+  - id: provider.openrouter
+    kind: provider
+    description: Query OpenRouter when OPENROUTER_API_KEY is configured.
+    callerScopes: [orchestrator, lead]
+    tags: [provider, openrouter, fallback]
+    timeoutMs: 30000
+    retryCount: 2
+    costClass: network
+    enabled: true
+  - id: bridge.oasis
+    kind: bridge
+    description: Start or health-check the local OASIS bridge process.
+    callerScopes: [orchestrator]
+    tags: [bridge, oasis, local]
+    timeoutMs: 15000
+    retryCount: 1
+    costClass: free
+    enabled: true
+  - id: bridge.mirofish
+    kind: bridge
+    description: Start or health-check the local MiroFish bridge process.
+    callerScopes: [orchestrator]
+    tags: [bridge, mirofish, local]
+    timeoutMs: 15000
+    retryCount: 1
+    costClass: free
+    enabled: true

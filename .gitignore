@@ -1,0 +1,13 @@
+node_modules/
+.DS_Store
+.env
+.env.local
+.agentic/
+dist/
+coverage/
+vendor/MiroFish/
+services/oasis-bridge/.venv/
+services/mirofish-bridge/.venv/
+__pycache__/
+*.pyc
+._*

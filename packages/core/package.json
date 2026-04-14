@@ -1,0 +1,11 @@
+{
+  "name": "@agentic/core",
+  "version": "0.1.0",
+  "type": "module",
+  "dependencies": {
+    "yaml": "^2.8.1"
+  },
+  "scripts": {
+    "build": "bun build src/index.ts --outdir dist --target bun"
+  }
+}

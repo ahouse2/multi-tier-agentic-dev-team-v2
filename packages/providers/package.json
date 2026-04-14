@@ -1,0 +1,11 @@
+{
+  "name": "@agentic/providers",
+  "version": "0.1.0",
+  "type": "module",
+  "dependencies": {
+    "@agentic/core": "workspace:*"
+  },
+  "scripts": {
+    "build": "bun build src/index.ts --outdir dist --target bun"
+  }
+}

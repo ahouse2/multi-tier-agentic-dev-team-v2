@@ -1,0 +1,16 @@
+{
+  "name": "@agentic/cli",
+  "version": "0.1.0",
+  "type": "module",
+  "dependencies": {
+    "@agentic/core": "workspace:*",
+    "@agentic/knowledge": "workspace:*",
+    "@agentic/orchestrator": "workspace:*",
+    "@agentic/tools": "workspace:*",
+    "@agentic/providers": "workspace:*",
+    "@agentic/testing": "workspace:*"
+  },
+  "scripts": {
+    "build": "bun build src/index.ts --outdir dist --target bun"
+  }
+}

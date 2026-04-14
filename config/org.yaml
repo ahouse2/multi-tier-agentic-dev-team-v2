@@ -1,0 +1,71 @@
+dossierRoot: org/teams
+orchestrator:
+  callsign: Atlas
+  dossier: org/teams/orchestrator/atlas.md
+teams:
+  - name: Architecture
+    lead:
+      callsign: Kepler
+      dossier: org/teams/architecture/lead.md
+    specialists:
+      - callsign: Lattice
+        dossier: org/teams/architecture/specialists/lattice.md
+      - callsign: Vector
+        dossier: org/teams/architecture/specialists/vector.md
+      - callsign: Relay
+        dossier: org/teams/architecture/specialists/relay.md
+  - name: Platform
+    lead:
+      callsign: Forge
+      dossier: org/teams/platform/lead.md
+    specialists:
+      - callsign: Circuit
+        dossier: org/teams/platform/specialists/circuit.md
+      - callsign: Ledger
+        dossier: org/teams/platform/specialists/ledger.md
+      - callsign: Switch
+        dossier: org/teams/platform/specialists/switch.md
+  - name: Delivery
+    lead:
+      callsign: Helix
+      dossier: org/teams/delivery/lead.md
+    specialists:
+      - callsign: Patch
+        dossier: org/teams/delivery/specialists/patch.md
+      - callsign: Frame
+        dossier: org/teams/delivery/specialists/frame.md
+      - callsign: Bridge
+        dossier: org/teams/delivery/specialists/bridge.md
+  - name: Verification
+    lead:
+      callsign: Sentinel
+      dossier: org/teams/verification/lead.md
+    specialists:
+      - callsign: Probe
+        dossier: org/teams/verification/specialists/probe.md
+      - callsign: Shield
+        dossier: org/teams/verification/specialists/shield.md
+      - callsign: Gauge
+        dossier: org/teams/verification/specialists/gauge.md
+  - name: Research and Knowledge
+    lead:
+      callsign: Scribe
+      dossier: org/teams/research-knowledge/lead.md
+    specialists:
+      - callsign: Scout
+        dossier: org/teams/research-knowledge/specialists/scout.md
+      - callsign: Index
+        dossier: org/teams/research-knowledge/specialists/index.md
+      - callsign: Brief
+        dossier: org/teams/research-knowledge/specialists/brief.md
+  - name: Operations and Release
+    lead:
+      callsign: Harbor
+      dossier: org/teams/operations-release/lead.md
+    specialists:
+      - callsign: Launch
+        dossier: org/teams/operations-release/specialists/launch.md
+      - callsign: Beacon
+        dossier: org/teams/operations-release/specialists/beacon.md
+      - callsign: Meter
+        dossier: org/teams/operations-release/specialists/meter.md
